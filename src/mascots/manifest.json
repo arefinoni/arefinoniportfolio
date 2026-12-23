@@ -1,0 +1,128 @@
+﻿[
+    {
+        "sourceFile":  "coffee-lover.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "cccabbbab19347a498f891b8f8193e6e3333c06161178cc6fe138db0c9fd4c3b",
+        "cutoutFile":  "coffee-lover-cutout.png",
+        "cutoutWidth":  663,
+        "cutoutHeight":  1088,
+        "cutoutSha256":  "565c770521f7b70f0ad904b6508144560a210122342e62960368ae0900f37eb6",
+        "cropBox":  {
+                        "x":  108,
+                        "y":  69,
+                        "width":  615,
+                        "height":  1040
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.609375
+    },
+    {
+        "sourceFile":  "fast-learner.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "0cc7c345fad027b1d6b1bf2967ad5df1bb7246e409f74afe5574e5d3c2ee3fa9",
+        "cutoutFile":  "fast-learner-cutout.png",
+        "cutoutWidth":  716,
+        "cutoutHeight":  1143,
+        "cutoutSha256":  "3f9237ec99b77e4054395df9b7da5c35d41135ebacf4e79030ea0dcdeef26eef",
+        "cropBox":  {
+                        "x":  88,
+                        "y":  36,
+                        "width":  668,
+                        "height":  1095
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.626422
+    },
+    {
+        "sourceFile":  "jake-of-all-trades.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "bf7df057c59406f298f8bfbb12ee57f1d2d9ccfd701cf81440b9b21b0d9b0575",
+        "cutoutFile":  "jake-of-all-trades-cutout.png",
+        "cutoutWidth":  718,
+        "cutoutHeight":  1138,
+        "cutoutSha256":  "bf6447895799be82839d62d4ad11d4274c0058b73f0cd3e0216c2cfd63f091c7",
+        "cropBox":  {
+                        "x":  81,
+                        "y":  42,
+                        "width":  670,
+                        "height":  1090
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.630931
+    },
+    {
+        "sourceFile":  "portfolio.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "b31b1224bd38f1defdb3acfd5a849cfb06ac0ee1a468340141dbf607cc2830ab",
+        "cutoutFile":  "portfolio-cutout.png",
+        "cutoutWidth":  728,
+        "cutoutHeight":  1142,
+        "cutoutSha256":  "3c7e3ccce51f8e898088369c94f5a153f475fe2984b3679bd57d5c0d45a5e040",
+        "cropBox":  {
+                        "x":  56,
+                        "y":  37,
+                        "width":  680,
+                        "height":  1094
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.637478
+    },
+    {
+        "sourceFile":  "problem-solver.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "bf7df057c59406f298f8bfbb12ee57f1d2d9ccfd701cf81440b9b21b0d9b0575",
+        "cutoutFile":  "problem-solver-cutout.png",
+        "cutoutWidth":  726,
+        "cutoutHeight":  1148,
+        "cutoutSha256":  "dc22f47d5f924fd5bbbbeb52715cbd81c3809d42e601d0c0b6ea57269bcd1b8d",
+        "cropBox":  {
+                        "x":  81,
+                        "y":  42,
+                        "width":  670,
+                        "height":  1090
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.632404
+    },
+    {
+        "sourceFile":  "programmer.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "bb0d66f81e50d7a9b6146c48a375c5e1e191c38a13891696950a8bf1a4b621e4",
+        "cutoutFile":  "programmer-cutout.png",
+        "cutoutWidth":  732,
+        "cutoutHeight":  1119,
+        "cutoutSha256":  "abce403938e1328a1b1a9336712c95b10a96ca7d70b274b0b9761f3e58490956",
+        "cropBox":  {
+                        "x":  103,
+                        "y":  21,
+                        "width":  675,
+                        "height":  1110
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.654155
+    },
+    {
+        "sourceFile":  "thinker-designer.png",
+        "sourceWidth":  864,
+        "sourceHeight":  1152,
+        "sourceSha256":  "bb0d66f81e50d7a9b6146c48a375c5e1e191c38a13891696950a8bf1a4b621e4",
+        "cutoutFile":  "thinker-designer-cutout.png",
+        "cutoutWidth":  723,
+        "cutoutHeight":  1158,
+        "cutoutSha256":  "029afb3b9dec8a41ca2a50ce758edbec34d9cd73f1dcea15430090e745654523",
+        "cropBox":  {
+                        "x":  103,
+                        "y":  21,
+                        "width":  675,
+                        "height":  1110
+                    },
+        "marginPx":  24,
+        "aspectRatio":  0.624352
+    }
+]
