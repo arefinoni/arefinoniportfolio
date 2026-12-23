@@ -11,7 +11,7 @@
     "typecheck:functions": "tsc -p functions/tsconfig.json --noEmit",
     "cf-typegen": "wrangler types",
     "dev:cf": "npm run build && wrangler pages dev dist",
-    "deploy:cf": "npm run build && wrangler pages deploy dist --project-name weirdly-nerd",
+    "deploy:cf": "npm run build && wrangler pages deploy dist --project-name its",
     "extract:mascots": "python3 scripts/extract_cutouts.py"
   },
   "dependencies": {
